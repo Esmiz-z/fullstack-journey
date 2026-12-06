@@ -1,0 +1,36 @@
+body{
+ background-color: darkslategray;
+ font-family: Arial, sans-serif;}
+.blog-post-card{
+  background-color:white;
+  border-radius:20px;
+  width:400px;
+  text-align:center;
+  margin:100px auto;
+}
+.post-img{
+  width:400px;
+  border-bottom:5px solid lightgray;
+}
+.post-content{
+  padding:20px;
+}
+.post-title{
+color:blue;
+margin:10px;
+}
+.post-excerpt{
+  color:brown;
+margin:20px;
+}
+.read-more{
+  color:white;
+  background-color:green;
+  padding:15px;
+  margin:10px;
+  border-radius:15px;
+  display:inline-block;
+}
+.read-more:hover{
+  background-color:orange;
+}
